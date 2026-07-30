@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# Checkpoints (.pth ~375MB, .safetensors conversion output) live on the
+# HuggingFace Hub, never in this git repo.
+*.pth
+*.safetensors
